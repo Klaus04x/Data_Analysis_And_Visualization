@@ -2,13 +2,13 @@
 
 ## Thông tin đề tài
 
-**Môn học:** Phân tích và Trực quan hóa Dữ liệu
-**Tên đề tài:** Dashboard theo dõi Marketing Funnel
-**Sinh viên thực hiện:** Nguyễn Tiến Thanh
-**MSV:** 22810310382
-**Lớp:** D17CNPM6
-**Mục tiêu:** Kết hợp dữ liệu web analytics và quảng cáo để phân tích hành trình khách hàng từ Nhận biết đến Chuyển đổi
-**Công nghệ sử dụng:** Python (Pandas, Matplotlib, Seaborn, Plotly), Tableau
+**Môn học:** Phân tích và Trực quan hóa Dữ liệu <br/>
+**Tên đề tài:** Dashboard theo dõi Marketing Funnel <br/>
+**Sinh viên thực hiện:** Nguyễn Tiến Thanh <br/>
+**MSV:** 22810310382 <br/>
+**Lớp:** D17CNPM6 <br/>
+**Mục tiêu:** Kết hợp dữ liệu web analytics và quảng cáo để phân tích hành trình khách hàng từ Nhận biết đến Chuyển đổi <br/>
+**Công nghệ sử dụng:** Python (Pandas, Matplotlib, Seaborn, Plotly), Tableau 
 
 ---
 
