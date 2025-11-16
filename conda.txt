@@ -1,0 +1,1 @@
+conda install pandas numpy matplotlib seaborn plotly jupyter notebook ipykernel openpyxl xlsxwriter -y
